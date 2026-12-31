@@ -99,7 +99,12 @@ a {
 
 /* HERO */
 
-.hero {
+.hero h1 {
+  color : #35152f;
+}
+
+  .hero  {
+{
   min-height: calc(100vh - 78px);
 
   display: grid;
