@@ -5,15 +5,15 @@
 }
 
 :root {
-  --pink: #f3e9e6;
-  --blush: #f3e9e6;
-  --lilac: #f3e9e6;
-  --purple: #704078;
-  --deep-purple: #29132d;
-  --text: #29202b;
-  --muted: #625466;
+  --pink: #f7e8ef;
+  --blush: #f4d8e5;
+  --lilac: #e9dff2;
+  --purple: #76527f;
+  --deep-purple: #4b3158;
+  --text: #302735;
+  --muted: #756b77;
   --white: #fffafd;
-  --line: #d8cbd4;
+  --line: #eadde8;
 }
 
 html {
@@ -23,7 +23,7 @@ html {
 body {
   font-family: "DM Sans", sans-serif;
   color: var(--text);
-  background: var(--pueple);
+  background: var(--white);
   line-height: 1.65;
 }
 
@@ -73,7 +73,7 @@ a {
 }
 
 .nav a {
-  color: purple;
+  color: #635768;
   transition: 0.2s;
 }
 
@@ -99,12 +99,7 @@ a {
 
 /* HERO */
 
-.hero h1 {
-  color : #35152f;
-}
-
-  .hero  {
-{
+.hero {
   min-height: calc(100vh - 78px);
 
   display: grid;
@@ -129,7 +124,7 @@ a {
   letter-spacing: 0.18em;
   font-size: 0.72rem;
   font-weight: 600;
-  color: #49304f;
+  color: var(--purple);
   margin-bottom: 15px;
 }
 
