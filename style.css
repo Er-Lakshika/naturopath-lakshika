@@ -5,15 +5,15 @@
 }
 
 :root {
-  --pink: #f7e8ef;
-  --blush: #f4d8e5;
-  --lilac: #e9dff2;
-  --purple: #76527f;
-  --deep-purple: #4b3158;
-  --text: #302735;
-  --muted: #756b77;
+  --pink: #f3e9e6;
+  --blush: #f3e9e6;
+  --lilac: #f3e9e6;
+  --purple: #704078;
+  --deep-purple: #29132d;
+  --text: #29202b;
+  --muted: #625466;
   --white: #fffafd;
-  --line: #eadde8;
+  --line: #d8cbd4;
 }
 
 html {
