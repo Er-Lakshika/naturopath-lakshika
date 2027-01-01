@@ -22,7 +22,8 @@ html {
 
 body {
   font-family: "DM Sans", sans-serif;
-  color: var(--text);
+  color: #542137;
+}
   background: var(--white);
   line-height: 1.65;
 }
