@@ -621,3 +621,12 @@ footer p {
   border-radius: 15px;
   width: 100px;
 }
+
+/* FINAL HERO TEXT COLOUR FIX */
+
+.hero .hero-content h1,
+.hero .hero-content h1 em,
+.hero .hero-content .hero-text,
+.hero .hero-content .eyebrow {
+  color: #A36B93 !important;
+}
