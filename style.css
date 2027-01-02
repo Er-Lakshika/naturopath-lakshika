@@ -114,7 +114,7 @@ a {
   letter-spacing: 0.18em;
   font-size: 0.72rem;
   font-weight: 600;
-  color: #A36B39;
+  color: #A36B93;
   margin-bottom: 15px;
 }
 
@@ -126,11 +126,11 @@ a {
   font-size: clamp(3.4rem, 7vw, 6.8rem);
   line-height: 0.98;
   font-weight: 500;
-  color: var(--dark-pink);
+  color: #A36B93;
 }
 
 .hero .eyebrow {
-  color: var(--dark-pink);
+  color: #A36B93;
 }
 
 .hero-text {
